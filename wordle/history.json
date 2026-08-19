@@ -1,0 +1,27 @@
+[
+    {
+        "won": true,
+        "attempts": 3,
+        "word": "apple"
+    },
+    {
+        "won": true,
+        "attempts": 4,
+        "word": "grape"
+    },
+    {
+        "won": false,
+        "attempts": 6,
+        "word": "storm"
+    },
+    {
+        "won": true,
+        "attempts": 2,
+        "word": "table"
+    },
+    {
+        "won": false,
+        "attempts": 6,
+        "word": "lemon"
+    }
+]
